@@ -23,11 +23,17 @@ HIPAA signed into law August 21, 1996
 ○ Created to “improve the portability and accountability of health insurance 
 coverage”
 ○ Intended to combat waste, fraud, and abuse in the health insurance industry
+
 ● Privacy rule
+
 ○ Compliance date was April 14, 2003
+
 ● Security rule
+
 ○ Compliance date was April 21, 2005
+
 ● Breach Notification rule
+
 ○ Effective as of September 23, 2009
 
 Payment Card Industry Data Security Standard (PCI-DSS)

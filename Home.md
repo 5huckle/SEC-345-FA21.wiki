@@ -24,17 +24,70 @@ HIPAA signed into law August 21, 1996
 coverage”
 ○ Intended to combat waste, fraud, and abuse in the health insurance industry
 
-● Privacy rule
+● Privacy rule - limits release of private information, creates conditions upon which to release information
 
 ○ Compliance date was April 14, 2003
 
-● Security rule
+● Security rule - To increase physical, intellectual, and virtual security
 
 ○ Compliance date was April 21, 2005
 
-● Breach Notification rule
+● Breach Notification rule - Decreases response time, thereby increasing security in theory. 
 
 ○ Effective as of September 23, 2009
+
+
+### Who must comply?
+
+All health insurance providers, health coverage plans, and businesses must comply with HIPPA
+
+
+### Enforcement and penalties
+
+There are Four Categories to HIPPA Violation:
+1. Entity was unaware, could not have realistically known
+2. Should have been aware but could not have reasonably prevented
+3. Willful neglect of HIPPA Rules where violation has been 
+addressed within 30 days
+4. Willful neglect of HIPPA Rules without being timely addressed 
+
+Penalties based on number of violations
+● Max fine can be evaluated for any violation (Even Cat. 1)
+● Category 1: $100 minimum per violation, max $50,000
+● Category 2: $1,000 minimum per violation, max $50,000
+● Category 3: $10,000 minimum per violation, max $50,000
+● Category 4: $50,000 minimum per violation, no max fine
+● Individuals may also receive criminal penalties, up to 10 years in 
+jail.
+
+### Ease of Compliance
+
+Wide range regulations that an entity is required to comply with
+● Time intensive and costly to implement: 
+○ Range from an average of $10k for a small practice to $14M for 
+large organizations
+○ Average of $3.1M for implementation (CMU Study)
+● Any small violation could result in a fine - need to always stay 
+complaint all of the time
+● Coordination across departments to ensure compliance is difficult
+
+### Benefits / Value
+
+● Required for many organizations to be compliant
+● Improves security of data across healthcare industry
+● Adds base level of trust of HIPPA compliant organizations
+● Requirement to report breaches increases transparency
+● Organizations don’t get fined
+
+### Challenges/Drawbacks
+● Required effort to become and stay compliant takes away budget for 
+care-related activities
+● Degraded client/customer/patient experience, required to approve 
+record disclosure which can delay care
+● Expensive for organizations to stay compliant, increases overhead 
+and complexity
+
+ 
 
 Payment Card Industry Data Security Standard (PCI-DSS)
 

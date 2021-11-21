@@ -17,7 +17,7 @@ Notes on how hard/easy it is for organizations to comply and most challenging co
 The benefits/value of the regulation
 The potential drawbacks/challenges/weaknesses of the regulation
 
-#Health Insurance Portability and Accountability Act (HIPAA) - Focus on Security Rule, Privacy Rule, and Breach Notification Rule
+# Health Insurance Portability and Accountability Act (HIPAA) - Focus on Security Rule, Privacy Rule, and Breach Notification Rule
 ### History 
 HIPAA signed into law August 21, 1996
 ○ Created to “improve the portability and accountability of health insurance 

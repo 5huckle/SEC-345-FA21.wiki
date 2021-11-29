@@ -62,10 +62,15 @@ Risk management is the identification, evaluation, and prioritization of risks f
 > Continuously monitor control implementation and risks to the system
 
 
+***
+
 
 # Entry 2
 
 # Entry 3
+
+
+***
 
 
 ## Health Insurance Portability and Accountability Act (HIPAA) - Focus on Security Rule, Privacy Rule, and Breach Notification Rule
@@ -325,3 +330,6 @@ It is expensive to implement the privacy rights requirements, and requires more
 infrastructure for a business that deals specifically with privacy rights and making sure 
 they are available to the users. This can be difficult for smaller companies, but the 
 alternative is very high fines to face. 
+***
+
+***

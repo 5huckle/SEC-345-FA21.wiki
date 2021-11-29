@@ -3,6 +3,65 @@ Welcome to the SEC-345-FA21 wiki!
 ### Jibreel Hamid-Diaz, SEC-345
 
 # Entry 1
+## Types of Bias
+
+* Motivational Bias: 
+“Filter” that changes what say/do from what you believe
+
+* Cognitive Bias: 
+Unconscious factors that can distort beliefs
+
+* Nonverbal Bias:
+We prefer to scrap our own opinion in favor of the groups opinion
+
+* Affinity Bias:
+When we tend to agree with someone we find familiarity in
+
+* Halo Effect:
+When we let a good thing about someone overrule the bad
+
+* Similarity Bias:
+We tend to work with people who are similar
+
+* Contrast Effect:
+Comparing someone to the prior person
+
+* Attribution Bias:
+Blaming people for things?
+
+* Confirmation Bias: 
+Looking for reasons to back up our pre conceived notions
+
+* Conformity Bias:
+Judgment based on personal or societal values
+
+## What is a Risk Management Framework (RMF)?
+
+Risk management is the identification, evaluation, and prioritization of risks followed by strategized and calculated plans to mitigate and minimize risk as efficiently as possible
+
+## Steps to create a RMF
+1. Prepare
+> Basic (and advanced) prep to identify and locate threats. Protection against threats
+
+2. Categorize
+> Categorize the collected information to better analyze
+
+3. Select
+> Pick NIST 800-53 controls to implement based on importance and cost
+
+4. Implement
+> Implement the controls and document how controls are deployed
+
+5. Assess
+> Assess to determine if the controls are in place, operating as intended, and producing the desired results
+
+6. Authorize
+> Senior official makes a risk-based decision to authorize the system (to operate)
+
+7. Monitor
+> Continuously monitor control implementation and risks to the system
+
+
 
 # Entry 2
 

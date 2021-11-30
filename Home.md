@@ -67,6 +67,23 @@ Risk management is the identification, evaluation, and prioritization of risks f
 
 # Entry 2
 
+## Risk Management
+The goal of any senior management team is to mitigate risk to their company as much as possible. Risks are everywhere, but are only an issue when you have vulnerabilities in your company. The job of cyber security is to mitigate the cyber risks and when they inevitably happen, respond quickly and efficiently. 
+
+There are different strategies to efficiently mitigating risk.
+
+* Acceptance 
+* Transference
+* Avoidance
+* Reduction 
+* Rejecting
+* Deterrence 
+
+
+Cost of threat is an analysis that determines which of these strategies would be ideal. Risks with minimal ARO (Annual Rate of Occurence) and a high cost of maintenance may be something 
+
+
+
 # Entry 3
 
 
